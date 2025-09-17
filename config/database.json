@@ -1,0 +1,20 @@
+{
+  "development": {
+    "host": "194.164.160.141",
+    "user": "bellvitge2025", 
+    "password": "bellvitge#2025",
+    "database": "bellvitge2025",
+    "port": 3306,
+    "charset": "utf8mb4",
+    "timezone": "Europe/Amsterdam"
+  },
+  "production": {
+    "host": "194.164.160.141",
+    "user": "bellvitge2025",
+    "password": "bellvitge#2025",
+    "database": "bellvitge2025",
+    "port": 3306,
+    "charset": "utf8mb4",
+    "timezone": "Europe/Amsterdam"
+  }
+}
